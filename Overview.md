@@ -1,6 +1,6 @@
 # Description
 
-This MOD adds maple syrup production. Maple syrup is produced by collecting maple sap in buckets and boiling it.
+This MOD adds maple syrup production to Vintage Story. Maple syrup is produced by collecting maple sap in buckets and boiling it.
 
 # Production overview
 
